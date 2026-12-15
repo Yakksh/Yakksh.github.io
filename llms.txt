@@ -1,0 +1,42 @@
+# Yaksh Sharma
+
+> Yaksh Sharma is a Software Developer at FormulaQ Solutions Pvt. Ltd. (remote, since November 2023) who builds backend systems with Python, Django and AWS, with a foundation in data science and machine learning. Education: B.Tech in Computer Science & Engineering from Rajasthan Institute of Engineering & Technology, Jaipur (graduated August 2023, CGPA 9.2/10).
+
+This file summarises the portfolio at https://yakksh.github.io/ for language models and AI search tools. The portfolio page is the source of truth.
+
+## Experience
+
+- Software Developer, FormulaQ Solutions Pvt. Ltd. (Nov 2023 - present, remote): core developer on a platform that migrates companies' accounting data between cloud accounting systems, built with Python and Django; worked on the pull/push engine that moves 100K+ records per client. On a SaaS subscription analytics product, built multi-factor login and owned the revenue and sales charts end to end. Also built OAuth integrations with third-party accounting platforms, refactored legacy Flask code running in production, and fixed critical production bugs on tight timelines.
+- Data Science & Analytics Intern, Data Shastri (Apr 2023 - Sep 2023, remote): scraped and analysed retail e-commerce product data; ran sentiment analysis with NLTK, Gensim and spaCy.
+- Data Science Intern, DeepThought EduTech Ventures (Oct 2022 - May 2023, remote): prepared the dataset and trained a spaCy named entity recognition (NER) model to tag pharmaceutical chemicals in text documents; made Tableau dashboards and KPI reports for stakeholders.
+
+## Projects
+
+- [ReasonLint](https://reasonlint.octapehar.com): AI-powered command-line code reviewer built in Go. It uses an LLM, through the OpenRouter API with your own key, to catch logic bugs linters miss (hidden assumptions, missing failure modes, untested edge cases) in a file, a directory or staged changes, and can run as a git pre-commit hook. Launched on Peerlist.
+- Money Honey: offline-first expense tracker for Android and iOS (React Native, Expo). All data stays on the phone; supports Indian categories and payment modes (UPI, wallets, cards), CSV export, JSON backup/restore and a biometric lock.
+- GPT-2 Clone: implementation of the GPT-2 architecture in PyTorch, based on the "Attention Is All You Need" paper, trained on a Shakespeare dataset for text generation.
+- [Movie Recommendation System](https://github.com/Yakksh/Movie-Recommendation-System): collaborative and content-based filtering (Python, scikit-learn, Pandas).
+- [AI Resume Analyzer](https://github.com/Yakksh/AI-Resume-Analyzer): NLP pipeline that parses resumes, matches skills to job descriptions and suggests improvements (Python, NLTK, spaCy).
+- [Smart Car Parking Counter](https://github.com/Yakksh/car-park-counter): real-time parking space detection from camera feeds (Python, OpenCV).
+- [Lung Disease Classifier](https://github.com/Yakksh/lung-disease-classifier): CNN that classifies lung conditions from chest X-rays (TensorFlow).
+
+## Skills
+
+- Languages: Python, JavaScript, SQL
+- Backend: Django, FastAPI, Flask, Node.js, Celery, REST APIs
+- Databases: PostgreSQL, Redis
+- Frontend: React, Svelte, HTML, CSS
+- Cloud & DevOps: AWS, GCP, Docker, CI/CD, Git, Sentry
+- Data & ML: Pandas, NumPy, scikit-learn, PyTorch, TensorFlow, NLTK, spaCy, Gensim, Tableau, Looker
+
+## Writing
+
+- [A Beginner's Guide to Big Data](https://medium.com/@Yakksh/a-beginners-guide-to-big-data-f0ff40ee5e3a)
+- [Thinking Outside the Box: A Beginner's Guide to Design Thinking](https://medium.com/@Yakksh/thinking-outside-the-box-a-beginners-guide-to-design-thinking-45cb3420a5dd)
+
+## Contact
+
+- Email: sharmayaksh945@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/yaksh-sharma/)
+- [GitHub](https://github.com/Yakksh)
+- [Medium](https://medium.com/@Yakksh)

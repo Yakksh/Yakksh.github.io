@@ -1121,7 +1121,7 @@ section {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
     gap: clamp(1.5rem, 3vw, 2rem);
 }
 
@@ -1200,6 +1200,27 @@ section {
 .skill-percentage {
     font-size: 0.9rem;
     color: var(--text-secondary);
+}
+
+/* Grouped skills: a category with its tools as tags (no proficiency levels) */
+.skill-item.skill-group {
+    align-items: flex-start;
+}
+
+.skill-group .skill-icon {
+    flex-shrink: 0;
+    /* dark glyph on the light circle (white-on-white was invisible) */
+    color: var(--bg-primary);
+}
+
+.skill-group .skill-info h4 {
+    margin-bottom: 0.8rem;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
 }
 
 /* Beyond Code Section - Diagonal Arrangement */
@@ -1962,6 +1983,28 @@ section {
     height: 100%;
     object-fit: cover;
     transition: var(--transition-slow);
+}
+
+/* Card header for projects without a screenshot: a large icon on a dark gradient */
+.card-image-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.08), transparent 60%),
+        linear-gradient(135deg, var(--bg-light) 0%, var(--bg-primary) 100%);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.card-image-icon i {
+    font-size: 4rem;
+    color: var(--text-secondary);
+    transition: var(--transition-slow);
+}
+
+.portfolio-card:hover .card-image-icon i {
+    transform: scale(1.1);
+    color: var(--text-primary);
 }
 
 .card-overlay {
